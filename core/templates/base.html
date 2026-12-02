@@ -36,9 +36,11 @@
      derecha. Tamaños y espaciados en core/static/css/base.css ("NAVBAR PRINCIPAL"). -->
 <nav class="navbar navbar-expand-lg bg-white">
   <div class="container">
-    <a class="navbar-brand" href="/">
-      <img src="{% static 'images/Logo_nav.png' %}" alt="Premium Eventos JM">
-    </a>
+    <a class="navbar-brand navbar-brand-dual" href="/">
+      <img src="{% static 'images/Logo_nav.png' %}" alt="Premium Eventos JM" class="brand-logo brand-logo-pej">
+      <span class="brand-divider" aria-hidden="true"></span>
+      <img src="{% static 'images/Logo_SENA.png' %}" alt="SENA" class="brand-logo brand-logo-sena">
+  </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
       <span class="navbar-toggler-icon"></span>
     </button>

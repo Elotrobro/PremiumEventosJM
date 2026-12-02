@@ -1674,3 +1674,34 @@ nav.navbar > .container {
         scroll-behavior: auto !important;
     }
 }
+
+/* Logos duales: Premium Eventos JM + SENA */
+.navbar-brand-dual {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-right: 1.5rem;
+}
+
+.navbar-brand-dual .brand-logo {
+  height: 48px;      /* ajusta según tu navbar */
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-brand-dual .brand-logo-sena {
+  height: 42px;      /* el SENA suele verse más grande, por eso es un poco menor */
+}
+
+.navbar-brand-dual .brand-divider {
+  width: 1px;
+  height: 32px;
+  background: #d0d0d0;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-brand-dual { gap: 10px; }
+  .navbar-brand-dual .brand-logo { height: 36px; }
+  .navbar-brand-dual .brand-logo-sena { height: 32px; }
+  .navbar-brand-dual .brand-divider { height: 24px; }
+}
